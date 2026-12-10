@@ -53,12 +53,11 @@ The system orchestrates four specialized agents:
 ### 📸 App Preview
 
 
-![Streamlit UI Demo 1](<img width="1475" height="784" alt="0" src="https://github.com/user-attachments/assets/f1420258-ea61-4c8b-a4e5-253c208d445b" />)
-*The main interface answering a query based on live web search.*
+![Main UI - Dark Knight Query](https://github.com/user-attachments/assets/2ced1891-f385-4e52-972e-3b5c6dcc3e25)
+*The main interface answering a query using the Web Search Agent.*
 
-
-![Streamlit UI Demo 1](PASTE_YOUR_FIRST_SCREENSHOT_LINK_HERE)
-*The main interface answering a query based on live web search.*
-
-![Streamlit UI Demo 2](PASTE_YOUR_SECOND_SCREENSHOT_LINK_HERE)
+![Evaluation Dashboard](LINK_TO_YOUR_SECOND_IMAGE)
 *The built-in Evaluation Dashboard showing latency and hallucination checks.*
+
+![LangSmith Trace](LINK_TO_YOUR_THIRD_IMAGE)
+*Backend observability using LangSmith to trace agent execution, latency, and token usage.*
