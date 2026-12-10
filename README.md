@@ -52,13 +52,13 @@ The system orchestrates four specialized agents:
 
 ### 📸 App Preview
 
-![Streamlit UI Demo 1](<img width="1475" height="784" alt="0" src="https://github.com/user-attachments/assets/35011270-4f3e-470c-b341-8fc262564e50" />
-)
 
-![Streamlit UI Demo 2](<img width="1475" height="785" alt="1" src="https://github.com/user-attachments/assets/ff7abff5-e21b-4fd8-9e0a-bfc190eb1ffe" />
-)
+![Streamlit UI Demo 1](<img width="1475" height="784" alt="0" src="https://github.com/user-attachments/assets/f1420258-ea61-4c8b-a4e5-253c208d445b" />)
 *The main interface answering a query based on live web search.*
 
-![Streamlit UI Demo 3](<img width="1471" height="703" alt="946658356_1857398575304742_2157194572037432108_n" src="https://github.com/user-attachments/assets/9203c4b8-b399-43a7-9bcc-9f4d81939dab" />
-)
+
+![Streamlit UI Demo 1](PASTE_YOUR_FIRST_SCREENSHOT_LINK_HERE)
+*The main interface answering a query based on live web search.*
+
+![Streamlit UI Demo 2](PASTE_YOUR_SECOND_SCREENSHOT_LINK_HERE)
 *The built-in Evaluation Dashboard showing latency and hallucination checks.*
