@@ -56,8 +56,10 @@ The system orchestrates four specialized agents:
 ![Main UI - Dark Knight Query](https://github.com/user-attachments/assets/2ced1891-f385-4e52-972e-3b5c6dcc3e25)
 *The main interface answering a query using the Web Search Agent.*
 
-![Evaluation Dashboard](LINK_TO_YOUR_SECOND_IMAGE)
+![Main UI - Dark Knight Query] (https://github.com/user-attachments/assets/77c83dcb-dc34-4002-8744-a35317f0394c)
+
 *The built-in Evaluation Dashboard showing latency and hallucination checks.*
 
-![LangSmith Trace](LINK_TO_YOUR_THIRD_IMAGE)
+<img width="1471" height="703" alt="946658356_1857398575304742_2157194572037432108_n" src="https://github.com/user-attachments/assets/0adcfee5-37ba-48e6-ba7c-07a93f34f1b7" />
+
 *Backend observability using LangSmith to trace agent execution, latency, and token usage.*
