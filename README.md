@@ -45,24 +45,24 @@ Observability: LangSmith
 📦 How to Run Locally
 Clone the repository:
 
-bash
 git clone https://github.com/Aikaksh-Singh-Routela/multi-agent-rag.git
 cd multi-agent-rag
+
 Create a virtual environment and install dependencies:
 
-bash
 python -m venv venv
 source venv/bin/activate  # On Windows: .\venv\Scripts\activate
 pip install -r requirements.txt
+
 Set up your .env file with your API keys:
 
-env
 GROQ_API_KEY="your_groq_key"
 LANGCHAIN_TRACING_V2="true"
 LANGCHAIN_API_KEY="your_langsmith_key"
 LANGCHAIN_PROJECT="Multi-Agent-RAG"
 TAVILY_API_KEY="your_tavily_key"
+
 Run the Streamlit app:
 
-bash
 python -m streamlit run app.py
+
